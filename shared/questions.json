@@ -1,0 +1,92 @@
+{
+  "_meta": {
+    "form": "NICHQ Vanderbilt Assessment Scale - TEACHER Informant",
+    "transcribedFrom": "Two photographs supplied by the clinic (page 1: items 1-31, page 2: items 32-43 and office-use box)",
+    "note": "The 'en' text is the original English wording as printed on the form. The 'te' text is a Telugu rendering that has NOT been clinically validated; it must be reviewed by a qualified translator before clinical use. English is always shown alongside Telugu."
+  },
+  "directions": {
+    "en": "Each rating should be considered in the context of what is appropriate for the age of the child you are rating and should reflect that child's behavior since the beginning of the school year. Please indicate the number of weeks or months you have been able to evaluate the behaviors:",
+    "te": "ప్రతి రేటింగ్‌ను మీరు అంచనా వేస్తున్న పిల్లల వయస్సుకు తగిన సందర్భంలో పరిగణించాలి మరియు పాఠశాల సంవత్సరం ప్రారంభం నుండి ఆ పిల్లల ప్రవర్తనను ప్రతిబింబించాలి. ఈ ప్రవర్తనలను మీరు ఎన్ని వారాలు లేదా నెలలు గమనించగలిగారో దయచేసి తెలపండి:"
+  },
+  "medicationStatus": {
+    "label": { "en": "This evaluation is based on a time when the child", "te": "ఈ మూల్యాంకనం పిల్లవాడు ఉన్న సమయం ఆధారంగా ఉంది" },
+    "options": [
+      { "value": "on_medication", "en": "was on medication", "te": "మందులు వాడుతున్నప్పుడు" },
+      { "value": "not_on_medication", "en": "was not on medication", "te": "మందులు వాడనప్పుడు" },
+      { "value": "not_sure", "en": "not sure?", "te": "ఖచ్చితంగా తెలియదు" }
+    ]
+  },
+  "symptomScale": [
+    { "value": 0, "en": "Never", "te": "ఎప్పుడూ కాదు" },
+    { "value": 1, "en": "Occasionally", "te": "అప్పుడప్పుడు" },
+    { "value": 2, "en": "Often", "te": "తరచుగా" },
+    { "value": 3, "en": "Very Often", "te": "చాలా తరచుగా" }
+  ],
+  "performanceScale": [
+    { "value": 1, "en": "Excellent", "te": "అద్భుతం" },
+    { "value": 2, "en": "Above Average", "te": "సగటు కంటే ఎక్కువ" },
+    { "value": 3, "en": "Average", "te": "సగటు" },
+    { "value": 4, "en": "Somewhat of a Problem", "te": "కొంత సమస్య" },
+    { "value": 5, "en": "Problematic", "te": "సమస్యాత్మకం" }
+  ],
+  "sections": [
+    { "id": "symptoms_1", "title": { "en": "Symptoms", "te": "లక్షణాలు" }, "scale": "symptom", "from": 1, "to": 18 },
+    { "id": "symptoms_2", "title": { "en": "Symptoms (items 19-35)", "te": "లక్షణాలు (19-35)" }, "scale": "symptom", "from": 19, "to": 35 },
+    { "id": "academic", "title": { "en": "Performance: Academic Performance", "te": "పనితీరు: విద్యా పనితీరు" }, "scale": "performance", "from": 36, "to": 38 },
+    { "id": "behavior", "title": { "en": "Classroom Behavioral Performance", "te": "తరగతి గది ప్రవర్తనా పనితీరు" }, "scale": "performance", "from": 39, "to": 43 }
+  ],
+  "items": [
+    { "n": 1, "en": "Fails to give attention to details or makes careless mistakes in schoolwork", "te": "పాఠశాల పనిలో వివరాలపై శ్రద్ధ చూపడంలో విఫలమవుతారు లేదా అజాగ్రత్త తప్పులు చేస్తారు" },
+    { "n": 2, "en": "Has difficulty sustaining attention to tasks or activities", "te": "పనులు లేదా కార్యకలాపాలపై శ్రద్ధను నిలుపుకోవడంలో ఇబ్బంది పడతారు" },
+    { "n": 3, "en": "Does not seem to listen when spoken to directly", "te": "నేరుగా మాట్లాడినప్పుడు వినడం లేదని అనిపిస్తుంది" },
+    { "n": 4, "en": "Does not follow through on instructions and fails to finish schoolwork (not due to oppositional behavior or failure to understand)", "te": "సూచనలను అనుసరించరు మరియు పాఠశాల పనిని పూర్తి చేయడంలో విఫలమవుతారు (ప్రతిఘటన ప్రవర్తన లేదా అర్థం చేసుకోలేకపోవడం వల్ల కాదు)" },
+    { "n": 5, "en": "Has difficulty organizing tasks and activities", "te": "పనులు మరియు కార్యకలాపాలను క్రమబద్ధీకరించడంలో ఇబ్బంది పడతారు" },
+    { "n": 6, "en": "Avoids, dislikes, or is reluctant to engage in tasks that require sustained mental effort", "te": "నిరంతర మానసిక శ్రమ అవసరమైన పనులలో పాల్గొనడాన్ని తప్పించుకుంటారు, ఇష్టపడరు లేదా విముఖత చూపుతారు" },
+    { "n": 7, "en": "Loses things necessary for tasks or activities (school assignments, pencils, or books)", "te": "పనులు లేదా కార్యకలాపాలకు అవసరమైన వస్తువులను (పాఠశాల అసైన్‌మెంట్లు, పెన్సిళ్లు, లేదా పుస్తకాలు) పోగొట్టుకుంటారు" },
+    { "n": 8, "en": "Is easily distracted by extraneous stimuli", "te": "అనవసరమైన ఉద్దీపనల వల్ల సులభంగా దృష్టి మరలుతుంది" },
+    { "n": 9, "en": "Is forgetful in daily activities", "te": "రోజువారీ కార్యకలాపాల్లో మరచిపోతారు" },
+    { "n": 10, "en": "Fidgets with hands or feet or squirms in seat", "te": "చేతులు లేదా కాళ్లను కదిలిస్తూ ఉంటారు లేదా సీటులో ఇబ్బందిగా కదులుతారు" },
+    { "n": 11, "en": "Leaves seat in classroom or in other situations in which remaining seated is expected", "te": "తరగతి గదిలో లేదా కూర్చొని ఉండాల్సిన ఇతర సందర్భాల్లో సీటు వదిలి లేస్తారు" },
+    { "n": 12, "en": "Runs about or climbs excessively in situations in which remaining seated is expected", "te": "కూర్చొని ఉండాల్సిన సందర్భాల్లో అధికంగా పరుగెత్తుతారు లేదా ఎక్కుతారు" },
+    { "n": 13, "en": "Has difficulty playing or engaging in leisure activities quietly", "te": "ఖాళీ సమయ కార్యకలాపాల్లో నిశ్శబ్దంగా ఆడటం లేదా పాల్గొనడంలో ఇబ్బంది పడతారు" },
+    { "n": 14, "en": "Is \u201Con the go\u201D or often acts as if \u201Cdriven by a motor\u201D", "te": "\u201Cఎల్లప్పుడూ కదులుతూ\u201D ఉంటారు లేదా తరచుగా \u201Cమోటారుతో నడిపించబడినట్లు\u201D ప్రవర్తిస్తారు" },
+    { "n": 15, "en": "Talks excessively", "te": "అధికంగా మాట్లాడతారు" },
+    { "n": 16, "en": "Blurts out answers before questions have been completed", "te": "ప్రశ్నలు పూర్తి కాకముందే సమాధానాలు చెప్పేస్తారు" },
+    { "n": 17, "en": "Has difficulty waiting in line", "te": "వరుసలో వేచి ఉండటంలో ఇబ్బంది పడతారు" },
+    { "n": 18, "en": "Interrupts or intrudes on others (eg, butts into conversations/games)", "te": "ఇతరులకు అంతరాయం కలిగిస్తారు లేదా చొరబడతారు (ఉదా., సంభాషణలు/ఆటల్లో దూరిపోవడం)" },
+    { "n": 19, "en": "Loses temper", "te": "కోపం కోల్పోతారు" },
+    { "n": 20, "en": "Actively defies or refuses to comply with adult\u2019s requests or rules", "te": "పెద్దల అభ్యర్థనలు లేదా నియమాలను ఉద్దేశపూర్వకంగా ధిక్కరిస్తారు లేదా పాటించడానికి నిరాకరిస్తారు" },
+    { "n": 21, "en": "Is angry or resentful", "te": "కోపంగా లేదా ఆగ్రహంగా ఉంటారు" },
+    { "n": 22, "en": "Is spiteful and vindictive", "te": "ద్వేషపూరితంగా మరియు పగతో ఉంటారు" },
+    { "n": 23, "en": "Bullies, threatens, or intimidates others", "te": "ఇతరులను బెదిరిస్తారు, భయపెడతారు లేదా వేధిస్తారు" },
+    { "n": 24, "en": "Initiates physical fights", "te": "శారీరక గొడవలను ప్రారంభిస్తారు" },
+    { "n": 25, "en": "Lies to obtain goods for favors or to avoid obligations (eg, \u201Ccons\u201D others)", "te": "వస్తువులు లేదా ప్రయోజనాలు పొందడానికి లేదా బాధ్యతలను తప్పించుకోవడానికి అబద్ధాలు చెబుతారు (ఉదా., ఇతరులను \u201Cమోసం\u201D చేస్తారు)" },
+    { "n": 26, "en": "Is physically cruel to people", "te": "ప్రజలపట్ల శారీరకంగా క్రూరంగా ఉంటారు" },
+    { "n": 27, "en": "Has stolen items of nontrivial value", "te": "గణనీయమైన విలువ గల వస్తువులను దొంగిలించారు" },
+    { "n": 28, "en": "Deliberately destroys others\u2019 property", "te": "ఇతరుల ఆస్తిని ఉద్దేశపూర్వకంగా నాశనం చేస్తారు" },
+    { "n": 29, "en": "Is fearful, anxious, or worried", "te": "భయం, ఆందోళన లేదా చింతతో ఉంటారు" },
+    { "n": 30, "en": "Is self-conscious or easily embarrassed", "te": "ఆత్మ చేతన కలిగి ఉంటారు లేదా సులభంగా సిగ్గుపడతారు" },
+    { "n": 31, "en": "Is afraid to try new things for fear of making mistakes", "te": "తప్పులు చేస్తామనే భయంతో కొత్త విషయాలను ప్రయత్నించడానికి భయపడతారు" },
+    { "n": 32, "en": "Feels worthless or inferior", "te": "తాను విలువలేనివాడినని లేదా తక్కువవాడినని భావిస్తారు" },
+    { "n": 33, "en": "Blames self for problems; feels guilty", "te": "సమస్యలకు తనను తానే నిందించుకుంటారు; అపరాధ భావన కలిగి ఉంటారు" },
+    { "n": 34, "en": "Feels lonely, unwanted, or unloved; complains that \u201Cno one loves him or her\u201D", "te": "ఒంటరిగా, అవాంఛితంగా లేదా ప్రేమించబడని భావన కలిగి ఉంటారు; \u201Cతనను ఎవరూ ప్రేమించరు\u201D అని ఫిర్యాదు చేస్తారు" },
+    { "n": 35, "en": "Is sad, unhappy, or depressed", "te": "విచారంగా, అసంతృప్తిగా లేదా నిరాశగా ఉంటారు" },
+    { "n": 36, "en": "Reading", "te": "చదవడం" },
+    { "n": 37, "en": "Mathematics", "te": "గణితం" },
+    { "n": 38, "en": "Written expression", "te": "రాత వ్యక్తీకరణ" },
+    { "n": 39, "en": "Relationship with peers", "te": "తోటివారితో సంబంధం" },
+    { "n": 40, "en": "Following directions", "te": "సూచనలను పాటించడం" },
+    { "n": 41, "en": "Disrupting class", "te": "తరగతికి అంతరాయం కలిగించడం" },
+    { "n": 42, "en": "Assignment completion", "te": "అసైన్‌మెంట్ పూర్తి చేయడం" },
+    { "n": 43, "en": "Organizational skills", "te": "సంస్థాగత నైపుణ్యాలు" }
+  ],
+  "officeUseFields": [
+    { "key": "count2or3_q1_9", "en": "Total number of questions scored 2 or 3 in questions 1-9", "te": "1-9 ప్రశ్నలలో 2 లేదా 3 స్కోర్ చేసిన ప్రశ్నల మొత్తం సంఖ్య" },
+    { "key": "count2or3_q10_18", "en": "Total number of questions scored 2 or 3 in questions 10-18", "te": "10-18 ప్రశ్నలలో 2 లేదా 3 స్కోర్ చేసిన ప్రశ్నల మొత్తం సంఖ్య" },
+    { "key": "totalSymptomScore_q1_18", "en": "Total Symptom Score for questions 1-18", "te": "1-18 ప్రశ్నల మొత్తం లక్షణ స్కోర్" },
+    { "key": "count2or3_q19_28", "en": "Total number of questions scored 2 or 3 in questions 19-28", "te": "19-28 ప్రశ్నలలో 2 లేదా 3 స్కోర్ చేసిన ప్రశ్నల మొత్తం సంఖ్య" },
+    { "key": "count2or3_q29_35", "en": "Total number of questions scored 2 or 3 in questions 29-35", "te": "29-35 ప్రశ్నలలో 2 లేదా 3 స్కోర్ చేసిన ప్రశ్నల మొత్తం సంఖ్య" },
+    { "key": "count4or5_q36_43", "en": "Total number of questions scored 4 or 5 in questions 36-43", "te": "36-43 ప్రశ్నలలో 4 లేదా 5 స్కోర్ చేసిన ప్రశ్నల మొత్తం సంఖ్య" },
+    { "key": "averagePerformanceScore", "en": "Average Performance Score", "te": "సగటు పనితీరు స్కోర్" }
+  ]
+}
